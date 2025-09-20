@@ -1,0 +1,18 @@
+File ini berisi pesan kesalahan yang ditampilkan kepada pengguna saat login http/https
+digunakan. Pesan-pesan ini dapat diubah agar antarmuka lebih ramah,
+termasuk terjemahan ke berbagai bahasa.
+internal-error = kesalahan internal ((error−orig))config−error=kesalahankonfigurasi((error-orig))
+not-logged-in = anda belum login (ip (ip))
+ippool-empty = tidak dapat memberikan alamat ip - alokasi alamat ip habis
+shutting-down = layanan hotspot sedang dimatikan
+user-session-limit = user atau voucher $(username) sudah ada yang menggunakan
+license-session-limit = telah terpakai ($(error-orig))
+wrong-mac-username = nama pengguna salah ((username)): ini bukan alamat MAC anda
+chap-missing = browser tidak mengirimkan respons (coba lagi, aktifkan JavaScript)
+invalid-username = username atau password salah
+invalid-mac = pengguna $(username) tidak diizinkan masuk dari alamat MAC ini
+uptime-limit = pengguna $(username) waktu telah habis
+traffic-limit = pengguna $(username) telah mencapai batas kuota data
+radius-timeout = server RADIUS tidak merespons
+auth-in-progress = sedang dalam proses otorisasi, coba lagi nanti
+radius-reply = $(error-orig)

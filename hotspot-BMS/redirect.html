@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang=id>
+<head>
+<meta charset=utf-8>
+<meta http-equiv=refresh content="2; url=$(link-redirect)">
+<meta http-equiv=pragma content=no-cache>
+<meta http-equiv=expires content=-1>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Hotspot Internet - Pengalihan</title>
+<link rel=stylesheet href=css/style.css>
+<style>body{background:linear-gradient(135deg,#0f2648 0,#2e4374 50%,#d32f2f 100%);background-size:cover;background-position:center;background-attachment:fixed;color:#fff;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif}.main{padding-left:20px;padding-right:20px;box-sizing:border-box}.wrap{padding:10px 20px!important;background-color:rgba(0,0,0,.4);text-align:center;border-radius:8px}.logo-top{max-width:210px;height:auto;margin-bottom:2px}.logo{max-width:140px;height:auto;margin-bottom:15px}h1{font-size:1.5em;margin-bottom:10px}.info a,p.info{color:#fff}.info.bt{background:linear-gradient(90deg,#4a90e2,#e0e0e0);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;text-shadow:none!important;margin-top:15px;white-space:nowrap;font-size:12px}</style>
+<script>
+function startClock() {
+            $(if popup == 'true')
+            open('$(link-status)', 'hotspot_status', 'toolbar=0,location=0,directories=0,status=0,menubars=0,resizable=1,width=290,height=200');
+            $(endif)
+            location.href = unescape('$(link-redirect-esc)');
+        }
+</script>
+</head>
+<body onLoad=startClock()>
+<div class=ie-fixMinHeight>
+<div class=main>
+<div class=wrap>
+<img class=logo-top src=tunggalnet.png alt="Logo TunggalNet"><img class=logo src=logo.png alt=Logo>
+<h1>Anda berhasil Login</h1>
+<p class=info>Jika tidak ada yang terjadi, klik <a href=$(link-redirect)>di sini</a></p>
+<p class="info bt">Supported by PT Pandawa Lintas Media</p>
+</div>
+</div>
+</div>
+</body>
+</html>

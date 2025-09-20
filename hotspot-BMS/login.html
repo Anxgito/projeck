@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="pragma" content="no-cache" />
+    <meta http-equiv="expires" content="-1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotspot Internet - Masuk</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #0f2648 0%, #2e4374 50%, #d32f2f 100%);
+            background-size: cover; background-position: center; background-attachment: fixed; color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .main { padding-left: 20px; padding-right: 20px; box-sizing: border-box; }
+        .wrap { 
+            padding: 10px 20px !important;
+            background-color: rgba(0, 0, 0, 0.4); 
+            text-align: center; 
+            border-radius: 8px; 
+        }
+        .logo-top { max-width: 210px; height: auto; margin-bottom: 2px; }
+        .logo { max-width: 140px; height: auto; margin-bottom: 5px; }
+        
+        .router-identity {
+            font-family: 'Orbitron', sans-serif;
+            background: linear-gradient(135deg, rgba(46, 67, 116, 0.7), rgba(26, 42, 76, 0.7));
+            border: 1px solid rgba(74, 108, 155, 0.5);
+            border-radius: 5px;
+            padding: 3px 10px;
+            display: inline-block;
+            margin-bottom: 6px;
+        }
+        .router-identity span {
+            background: linear-gradient(90deg, #a0c4ff, #e0e0e0); -webkit-background-clip: text;
+            background-clip: text; color: transparent; font-weight: bold; font-size: 12px;
+        }
+
+        label { 
+            margin-bottom: 4px !important; display: block; position: relative; 
+        }
+        input[name="username"],
+        input[name="password"] {
+            height: 38px !important; padding-top: 0 !important; padding-bottom: 0 !important; font-size: 15px !important;
+            text-align: center !important; padding-left: 45px !important; padding-right: 45px !important; box-sizing: border-box !important;
+        }
+        
+        .btn, .btn-info, .btn-trial-side {
+            padding: 6px 10px !important;
+            border-radius: 5px; box-sizing: border-box; font-weight: bold; cursor: pointer; transition: all 0.3s ease;
+            text-decoration: none; display: flex; text-align: center; color: white !important;
+            flex-direction: column; align-items: center; justify-content: center;
+        }
+        
+        .btn-main-text { font-size: 15px; font-weight: bold; line-height: 1.2; }
+        .btn-sub-text { font-size: 10px; font-weight: normal; opacity: 0.8; }
+        
+        label .ico {
+    position: absolute; /* Memastikan posisi diatur relatif terhadap <label> */
+    left: 5px;         /* Jarak dari kiri, sesuaikan jika perlu */
+    
+    /* Trik untuk membuat posisi pas di tengah secara vertikal */
+    top: 13%;
+    transform: translateY(-50%);
+    
+    height: 18px !important; /* Tinggi ikon */
+}
+        .toggle-password { position: absolute; right: 15px; top: 35%; bottom: 65%; margin: auto 0; width: 30px; height: 30px; cursor: pointer; z-index: 2; transform: none !important; }
+        .toggle-password svg { width: 100%; height: 100%; fill: #aaa; }
+        
+        .button-group { display: flex; gap: 8px; margin-top: 5px; }
+        .button-group .btn { flex-grow: 1; margin: 0; }
+        .btn-trial-side {
+            width: 33.33%; margin: 0; font-size: 13px !important;
+            background: linear-gradient(135deg, #28a745, #218838) !important;
+            border: 1px solid #55d473 !important; white-space: nowrap; line-height: 38px;
+            flex-direction: row;
+        }
+        .btn-trial-side:hover { background: linear-gradient(135deg, #218838, #1e7e34) !important; }
+
+        .btn {
+            background: linear-gradient(135deg, #2e4374, #1a2a4c) !important; border: 1px solid #4a6c9b !important;
+        }
+        .btn:hover { background: linear-gradient(135deg, #1a2a4c, #0f1f3a) !important; }
+
+        .btn-info {
+            width: 100%; margin-top: 4px;
+            background: linear-gradient(135deg, #d32f2f, #a01c1c) !important; border: 1px solid #ff7b7b !important;
+            animation: pulse 2s infinite;
+        }
+        .btn-info:hover { background: linear-gradient(135deg, #a01c1c, #7b1515) !important; animation: none; }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255, 82, 82, 0.7); } 70% { box-shadow: 0 0 0 10px rgba(255, 82, 82, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 82, 82, 0); } }
+        
+        .running-text-info {
+            font-weight: bold; font-size: 14px; color: #f5f5f5;
+            text-shadow: -1px -1px 1px rgba(0, 0, 0, 0.7), 1px 1px 1px rgba(255, 255, 255, 0.2);
+            padding: 5px 0; margin-top: 15px; margin-bottom: 8px;
+        }
+        
+        .info.bt {
+            background: linear-gradient(90deg, #4a90e2, #e0e0e0); -webkit-background-clip: text; background-clip: text;
+            color: transparent; font-weight: bold; text-shadow: none !important; margin-top: 15px;
+            white-space: nowrap; /* Ditambahkan agar teks tidak terpotong */
+			font-size: 12px; /* <-- TAMBAHKAN BARIS INI */
+        }
+    </style>
+</head>
+<body>
+    $(if chap-id)
+    <form name="sendin" action="$(link-login-only)" method="post" style="display:none">
+        <input type="hidden" name="username" /><input type="hidden" name="password" />
+        <input type="hidden" name="dst" value="$(link-orig)" /><input type="hidden" name="popup" value="true" />
+    </form>
+    <script src="/md5.js"></script>
+    <script>
+        function doLogin() {
+            document.sendin.username.value = document.login.username.value;
+            document.sendin.password.value = hexMD5('$(chap-id)' + document.login.password.value + '$(chap-challenge)');
+            document.sendin.submit();
+            return false;
+        }
+    </script>
+    $(endif)
+    <div class="ie-fixMinHeight">
+        <div class="main">
+            <div class="wrap animated fadeIn">
+                <form name="login" action="$(link-login-only)" method="post" $(if chap-id) onSubmit="return doLogin()" $(endif)>
+                    <input type="hidden" name="dst" value="$(link-orig)" /><input type="hidden" name="popup" value="true" />
+                    <img class="logo-top" src="tunggalnet.png" alt="Logo TunggalNet"><img class="logo" src="logo.png" alt="Logo">
+                    
+                    <div class="router-identity"><span>$(identity)</span></div>
+                    
+                    $(if error) <p class="info alert">$(error)</p> $(endif)
+                    
+                    <label>
+                        <img class="ico" src="img/user.svg" alt="#" /><input name="username" type="text" value="$(username)" placeholder="Nama Pengguna" />
+                    </label>
+                    <label>
+                        <img class="ico" src="img/password.svg" alt="#" /><input name="password" id="password" type="password" placeholder="Password" />
+                        <span id="togglePassword" class="toggle-password"></span>
+                    </label>
+                    
+                    <div class="button-group">
+                        $(if trial == 'yes')
+                        <a href="$(link-login-only)?dst=$(link-orig-esc)&username=T-$(mac-esc)" class="btn-trial-side">Coba Gratis</a>
+                        $(endif)
+                        <button type="submit" class="btn">
+                            <span class="btn-main-text">Login</span>
+                            <span class="btn-sub-text">Klik Disini</span>
+                        </button>
+                    </div>
+
+                </form>
+
+                <div class="running-text-info">
+                    <marquee behavior="scroll" direction="left" scrollamount="7">
+                        Untuk Informasi Dan Bantuan Teknis terkait jaringan kami, klik tombol Informasi Dan Bantuan di bawah ini
+                        &nbsp;&nbsp;&nbsp; ★ &nbsp;&nbsp;&nbsp;
+                        Harap simpan Voucher 🎫 dengan baik, Voucher jangan sampai hilang atau rusak sebelum masa aktiv nya habis
+                        &nbsp;&nbsp;&nbsp; ★ &nbsp;&nbsp;&nbsp;
+                        STOP ✋ Judi OnLine karna Judi OnLine=Penipuan Online
+                    </marquee>
+                </div>
+                
+                <a href="info.html" class="btn-info">
+                    <span class="btn-main-text">Informasi dan Bantuan</span>
+                    <span class="btn-sub-text">Klik Disini</span>
+                </a>
+
+                <p class="info bt">Supported by PT Pandawa Lintas media</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        const togglePassword = document.querySelector('#togglePassword'), passwordInput = document.querySelector('#password');
+        const eyeIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5C21.27 7.61 17 4.5 12 4.5zm0 13c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6zm0-10c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4z"/></svg>`;
+        const eyeSlashIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7c2.76 0 5 2.24 5 5 0 .65-.13 1.26-.36 1.83l2.92 2.92c1.51-1.26 2.7-2.89 3.43-4.75C21.27 7.61 17 4.5 12 4.5c-1.77 0-3.39.53-4.74 1.42l1.47 1.47C9.26 7.13 10.59 7 12 7zm-1.07 1.14L13 10.21c.57.25 1 .82 1 1.49 0 .9-.73 1.64-1.64 1.64-.67 0-1.24-.43-1.49-1l-2.07-2.07c.27-.08.54-.12.83-.12zM2.71 3.16l2.07 2.07C3.06 6.88 1.73 9.18 1 12c1.73 4.39 6 7.5 11 7.5 1.55 0 3.03-.3 4.38-.84l1.6 1.6L19.46 19 2 4.54l.71-.71zM12 17.5c-3.31 0-6-2.69-6-6 0-.96.23-1.86.63-2.66l1.97 1.97c-.06.22-.1.45-.1.69 0 2.21 1.79 4 4 4 .24 0 .47-.04.69-.1l1.97 1.97C13.86 17.27 12.96 17.5 12 17.5z"/></svg>`;
+        if(togglePassword) {
+            togglePassword.innerHTML = eyeSlashIcon;
+            togglePassword.addEventListener('click', function() {
+                const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+                passwordInput.setAttribute('type', type);
+                this.innerHTML = type === 'password' ? eyeSlashIcon : eyeIcon;
+            });
+        }
+		document.addEventListener("DOMContentLoaded", function() {
+    // Cari elemen yang menampilkan pesan error
+    // Biasanya pesan error ada di dalam tag <p>, <div>, atau <span>
+    // Kode ini akan mencari di seluruh halaman
+    var elements = document.getElementsByTagName('*');
+    var originalMessage = "you are already logged in - access denied";
+    var translatedMessage = "Anda sudah login. Akses ditolak."; // <-- GANTI DENGAN TERJEMAHAN ANDA
+
+    for (var i = 0; i < elements.length; i++) {
+        var element = elements[i];
+        if (element.innerHTML.trim() === originalMessage) {
+            element.innerHTML = translatedMessage;
+            // Anda juga bisa menambahkan style agar lebih terlihat
+            element.style.color = "#ff0000"; // Contoh: membuat teks menjadi merah
+            break; // Hentikan loop jika sudah ditemukan
+        }
+    }
+});
+    </script>
+</body>
+</html>
+

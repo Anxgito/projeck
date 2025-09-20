@@ -1,0 +1,72 @@
+Panduan Mengatasi Masalah Koneksi Hotspot [Nama Hotspot Anda]
+Halo Pelanggan Setia! 👋
+
+Kami paham koneksi internet yang lancar adalah kebutuhan penting. Terkadang, beberapa kendala kecil bisa terjadi. Panduan ini kami buat untuk membantu Anda mengatasi masalah paling umum secara mandiri dan cepat sebelum menghubungi kami.
+
+Bagian 1: Masalah Umum Seputar Voucher
+Ini adalah masalah yang paling sering terjadi saat akan menggunakan voucher.
+
+1. Kode Voucher Salah atau Tidak Ditemukan ⚠️
+Jika setelah memasukkan kode muncul pesan error seperti "invalid username or password" atau "kode salah", coba langkah berikut:
+
+Periksa Kembali Kode: Pastikan tidak ada salah ketik. Angka 0 sering tertukar dengan huruf O, atau angka 1 dengan huruf l.
+
+Perhatikan Huruf Besar/Kecil: Beberapa sistem membedakan huruf kapital dan huruf kecil. Masukkan kode persis seperti yang tertera di voucher.
+
+Hindari Spasi: Pastikan tidak ada spasi di awal atau di akhir kode yang Anda masukkan.
+
+2. Halaman Login Tidak Muncul Otomatis 🌐
+Anda sudah terhubung ke WiFi, tapi halaman untuk memasukkan kode voucher tidak muncul?
+
+Pancing dengan Membuka Browser: Buka browser (seperti Google Chrome, Firefox) dan coba kunjungi situs web non-HTTPS, misalnya http://detik.com atau http://example.com. Halaman login biasanya akan langsung muncul.
+
+Akses Manual: Jika cara di atas tidak berhasil, ketik alamat berikut di address bar browser Anda:
+http://[AlamatIPLoginAnda.com] (Gantilah ini dengan alamat IP atau DNS Name login hotspot Anda, contoh: 10.10.10.1 atau net.login)
+
+3. Voucher Sudah Digunakan 🔁
+Sistem kami mencatat bahwa satu kode voucher hanya untuk satu kali aktivasi pada satu perangkat. Jika muncul pesan bahwa voucher sudah digunakan:
+
+Pastikan Anda tidak sengaja mencoba memasukkan kode yang sama dua kali.
+
+Jika Anda membeli voucher baru dan yakin belum pernah menggunakannya, segera hubungi kami dengan menyertakan kode voucher tersebut.
+
+Bagian 2: Masalah Koneksi Lainnya
+Jika voucher sudah berhasil diaktifkan tapi masih ada kendala, coba periksa di bawah ini.
+
+1. Terhubung ke WiFi, Tapi Tidak Ada Internet 📶
+Ini biasanya terjadi karena dua hal:
+
+Belum Login: Anda sudah terhubung ke sinyal WiFi, tapi belum memasukkan kode voucher di halaman login. Silakan lakukan langkah "Halaman Login Tidak Muncul Otomatis" di atas.
+
+Durasi/Kuota Habis: Sesi internet Anda sudah berakhir. Sistem secara otomatis akan memutus koneksi saat durasi paket atau kuota data Anda habis. Silakan login kembali menggunakan voucher baru.
+
+2. Koneksi Terasa Lambat 🐢
+Kecepatan koneksi internet bersifat shared atau dibagi dengan pengguna lain.
+
+Jam Sibuk: Pada waktu-waktu tertentu (misalnya malam hari), jumlah pengguna biasanya lebih banyak, sehingga koneksi mungkin akan terasa lebih lambat dari biasanya.
+
+Sinyal Lemah: Semakin jauh Anda dari pemancar sinyal (Access Point), semakin lemah koneksi yang didapat. Cobalah untuk berpindah ke lokasi dengan sinyal yang lebih kuat.
+
+3. Tiba-tiba Terputus (Disconnect) 🔌
+Sistem hotspot memiliki batas waktu sesi. Jika Anda terputus, kemungkinan besar durasi paket voucher Anda telah habis. Anda bisa mengecek sisa waktu/kuota dengan mengunjungi kembali halaman login Anda (beberapa sistem menampilkannya setelah login).
+
+Kapan Harus Menghubungi Kami? 🙋‍♂️
+Jika Anda sudah mencoba semua langkah di atas namun masalah belum teratasi, jangan ragu untuk menghubungi kami. Siapkan informasi berikut agar kami bisa membantu lebih cepat:
+
+Kode voucher yang bermasalah.
+
+Jenis masalah yang Anda alami.
+
+Lokasi Anda saat mencoba terhubung.
+
+Kontak Kami:
+
+WhatsApp: [Isi Nomor WhatsApp Anda]
+
+Loket Penjualan: [Isi Lokasi Fisik Anda jika ada]
+
+Terima kasih telah menjadi pelanggan kami. Semoga panduan ini bermanfaat!
+
+Hormat kami,
+
+[Nama Hotspot Anda]
